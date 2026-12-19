@@ -18,7 +18,7 @@ This repository hosts the downloadable builds of Istimaa for macOS and Android. 
 | Platform | Version | File | Requirements |
 |---|---|---|---|
 | macOS | 1.2.25 | [Istimaa-1.2.25.dmg](https://github.com/daimagine/istimaa-releases/releases/download/mac-v1.2.25/Istimaa-1.2.25.dmg) | macOS 14 or later (macOS 13: [1.2.21](https://github.com/daimagine/istimaa-releases/releases/tag/mac-v1.2.21)) |
-| Android | 0.2.23 | [Istimaa-0.2.23.apk](https://github.com/daimagine/istimaa-releases/releases/download/android-v0.2.23/Istimaa-0.2.23.apk) | Android tablets, e-ink readers and phones |
+| Android | 0.2.24 | [Istimaa-0.2.24.apk](https://github.com/daimagine/istimaa-releases/releases/download/android-v0.2.24/Istimaa-0.2.24.apk) | Android tablets, e-ink readers and phones |
 
 All versions and their notes are on the [Releases](https://github.com/daimagine/istimaa-releases/releases) page.
 
